@@ -3,10 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Emna Ghannem, final-year Business Intelligence student at ISG Tunis.">
   <title>Emna Ghannem | Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
 
   <nav>
     <div class="logo">Emna Ghannem</div>
@@ -16,204 +19,273 @@
       <li><a href="#certificates">Certificates</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#contact">Contact</a></li>
-      
+      <li><a href="CV_Emna_Ghannem_EN.pdf" download class="btn">Download CV</a></li>
     </ul>
   </nav>
 
   <header id="hero">
-    <img src="pfp.jpg" alt="PFP" class="profile-pic">
     <div class="hero-text">
-      <h1>Emna Ghannem</h1>
-      <p>Final-year Business Intelligence student</p>
+      <span class="hand">hello, I'm</span>
+      <h1>Emna <em>Ghannem</em></h1>
+      <p class="hero-sub">Final-year Business Intelligence student at ISG Tunis, building data pipelines from warehouse to dashboard to model.</p>
+      <p class="hero-role">Focused on <span class="role-text" id="role">BI / Data Analytics</span><span class="caret" aria-hidden="true"></span></p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn solid">View projects</a>
+        <a href="CV_Emna_Ghannem_EN.pdf" download class="btn">Download CV</a>
+      </div>
     </div>
+    <img src="pfp.jpg" alt="Portrait of Emna Ghannem" class="profile-pic">
   </header>
+
+  <div class="marquee" aria-label="Tools and technologies">
+    <div class="marquee-track">
+      <ul>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="">Python</li>
+        <li><img src="sql.png" alt="">SQL</li>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="">PostgreSQL</li>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="">MySQL</li>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="">Oracle</li>
+        <li><img src="powerbi.png" alt="">Power BI</li>
+        <li><img src="Tableau_Logo.png" alt="">Tableau</li>
+        <li><img src="https://cdn.simpleicons.org/talend" alt="">Talend</li>
+        <li><img src="https://cdn.simpleicons.org/dbt" alt="">dbt</li>
+        <li><img src="excel.png" alt="">Excel</li>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="">Django</li>
+        <li><img src="https://cdn.simpleicons.org/scikitlearn" alt="">scikit-learn</li>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="">Java</li>
+        <li><img src="https://cdn.simpleicons.org/git" alt="">Git</li>
+        <li><img src="https://cdn.simpleicons.org/github" alt="">GitHub</li>
+        <li><img src="https://cdn.simpleicons.org/jira" alt="">JIRA</li>
+      </ul>
+      <ul aria-hidden="true">
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="">Python</li>
+        <li><img src="sql.png" alt="">SQL</li>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="">PostgreSQL</li>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="">MySQL</li>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="">Oracle</li>
+        <li><img src="powerbi.png" alt="">Power BI</li>
+        <li><img src="Tableau_Logo.png" alt="">Tableau</li>
+        <li><img src="https://cdn.simpleicons.org/talend" alt="">Talend</li>
+        <li><img src="https://cdn.simpleicons.org/dbt" alt="">dbt</li>
+        <li><img src="excel.png" alt="">Excel</li>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="">Django</li>
+        <li><img src="https://cdn.simpleicons.org/scikitlearn" alt="">scikit-learn</li>
+        <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="">Java</li>
+        <li><img src="https://cdn.simpleicons.org/git" alt="">Git</li>
+        <li><img src="https://cdn.simpleicons.org/github" alt="">GitHub</li>
+        <li><img src="https://cdn.simpleicons.org/jira" alt="">JIRA</li>
+      </ul>
+    </div>
+  </div>
+
   <section id="about">
-    <h2>About</h2>
-    <p>Third-year Business Computing student (Business Intelligence track) at ISG Tunis. My projects follow a BI pipeline from end to end: data integration and quality control, warehousing, KPI analysis, dashboards, and machine learning on top. I'm looking for a PFE internship starting February 2027 in BI / Data Analytics.</p>
+    <h2 data-num="01">About</h2>
+    <div class="about-grid">
+      <p class="about-text">My projects follow a BI pipeline from end to end: data integration and quality control, warehousing, KPI analysis, dashboards, and machine learning on top.</p>
+      <dl class="facts">
+        <div>
+          <dt>Studying</dt>
+          <dd>Business Computing, BI track · ISG Tunis</dd>
+        </div>
+        <div>
+          <dt>Focus</dt>
+          <dd>Data integration, warehousing, KPI analysis, dashboards, machine learning</dd>
+        </div>
+        <div>
+          <dt>Looking for</dt>
+          <dd>PFE internship starting February 2027 · BI / Data Analytics</dd>
+        </div>
+      </dl>
+    </div>
   </section>
 
   <section id="skills">
-  <h2>Skills</h2>
+    <h2 data-num="02">Skills</h2>
 
-  <div class="skill-group">
-  <h3>Programming Languages</h3>
-  <div class="tags">
-    <span class="tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="">Python</span>
-    <span class="tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="">Java</span>
-    <span class="tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt=""></span>
-  </div>
-</div>
+    <div class="skills-grid">
 
-<div class="skill-group">
-  <h3>Frameworks</h3>
-  <div class="tags">
-    <span class="tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="" style="filter: invert(1);">Django</span>
-  </div>
-</div>
-
-<div class="skill-group">
-  <h3>Query Languages</h3>
-  <div class="tags">
-    <span class="tag"><img src="sql.png" alt="">SQL</span>
-    <span class="tag"><img src="plsql.png" alt="">PL/SQL</span>
-  </div>
-</div>
-
-<div class="skill-group">
-  <h3>Database Systems</h3>
-  <div class="tags">
-    <span class="tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="">Oracle</span>
-    <span class="tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="">MySQL</span>
-    <span class="tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="">PostgreSQL</span>
-  </div>
-</div>
-
-<div class="skill-group">
-  <h3>BI & ETL Tools</h3>
-  <div class="tags">
-    <span class="tag"><img src="powerbi.png" alt="">Power BI</span>
-    <span class="tag"><img src="Tableau_Logo.png" alt="">Tableau</span>
-    <span class="tag"><img src="https://cdn.simpleicons.org/talend" alt="">Talend</span>
-    <span class="tag"><img src="excel.png" alt="">Excel</span>
-  </div>
-</div>
-
-<div class="skill-group">
-  <h3>Tools</h3>
-  <div class="tags">
-    <span class="tag"><img src="https://cdn.simpleicons.org/git" alt="">Git</span>
-    <span class="tag"><img src="https://cdn.simpleicons.org/github/E0D4D7" alt="">GitHub</span>
-    <span class="tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="">VS Code</span>
-    <span class="tag"><img src="https://cdn.simpleicons.org/jira" alt="">JIRA</span>
-    <span class="tag"><img src="https://cdn.simpleicons.org/diagramsdotnet" alt="">draw.io (UML)</span>
-    <span class="tag"><img src="https://cdn.simpleicons.org/camunda" alt="">Camunda (BPMN / DMN)</span>
-    <span class="tag"><img src="https://cdn.simpleicons.org/odoo" alt="">Odoo (ERP/CRM)</span>
-  </div>
-</div>
-</section>
-<section id="certificates">
-  <h2>Certificates</h2>
-
-  <div class="card-grid">
-
-    <a href="https://coursera.org/share/e037b1e0b3dd0d802a82aa3d7d9356a3" target="_blank" rel="noopener" class="card">
-      <img src="supervisedmlcertif.png" alt="Supervised Machine Learning certificate">
-      <div class="card-body">
-        <h3>Supervised Machine Learning: Regression and Classification</h3>
-        <p class="meta">DeepLearning.AI · Stanford Online · Coursera</p>
-        <p>Covered the fundamentals of supervised learning: linear regression with one and multiple variables, and classification using logistic regression. Learned the mechanics behind training models, including cost functions, gradient descent, feature scaling, and regularization to avoid overfitting.</p>
+      <div class="skill-group">
+        <h3>Programming Languages</h3>
+        <div class="tags">
+          <span class="tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="">Python</span>
+          <span class="tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="">Java</span>
+          <span class="tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="">C</span>
+        </div>
       </div>
-    </a>
 
-    <a href="https://coursera.org/share/c2f04f7d703069a2eb512e5db3f59234" target="_blank" rel="noopener" class="card">
-      <img src="advancedlearningcertif.jpg" alt="Advanced Learning Algorithms certificate">
-      <div class="card-body">
-        <h3>Advanced Learning Algorithms</h3>
-        <p class="meta">DeepLearning.AI · Stanford Online · Coursera</p>
-        <p>Learned the theory behind neural networks and how they make predictions, how to evaluate a model and diagnose problems like high bias or high variance, and how decision trees and tree ensembles work.</p>
+      <div class="skill-group">
+        <h3>Frameworks</h3>
+        <div class="tags">
+          <span class="tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="">Django</span>
+        </div>
       </div>
-    </a>
 
-    <a href="https://coursera.org/share/4e1c93f99307c757242a69f64ff16c70" target="_blank" rel="noopener" class="card">
-      <img src="unsupervisedmlcertif.jpg" alt="Unsupervised Learning, Recommenders, Reinforcement Learning certificate">
-      <div class="card-body">
-        <h3>Unsupervised Learning, Recommenders, Reinforcement Learning</h3>
-        <p class="meta">DeepLearning.AI · Stanford Online · Coursera</p>
-        <p>Learned the concepts behind clustering and anomaly detection, how recommender systems work (collaborative and content-based filtering), and the basic idea of reinforcement learning.</p>
+      <div class="skill-group">
+        <h3>Query Languages</h3>
+        <div class="tags">
+          <span class="tag"><img src="sql.png" alt="">SQL</span>
+          <span class="tag"><img src="plsql.png" alt="">PL/SQL</span>
+        </div>
       </div>
-    </a>
 
-    <a href="https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_6adde965de57a23d9753c5f0_1793105148592_completion_certificate.pdf" target="_blank" rel="noopener" class="card">
-      <img src="forage-da.png" alt="Deloitte Australia Data Analytics certificate">
-      <div class="card-body">
-        <h3>Deloitte Australia: Data Analytics</h3>
-        <p class="meta">Forage job simulation · Tableau · Excel</p>
-        <p>Built a Tableau dashboard on customer telemetry data, then classified and analyzed pay equity in Excel.</p>
+      <div class="skill-group">
+        <h3>Database Systems</h3>
+        <div class="tags">
+          <span class="tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" alt="">Oracle</span>
+          <span class="tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="">MySQL</span>
+          <span class="tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="">PostgreSQL</span>
+        </div>
       </div>
-    </a>
 
-    <a href="https://www.theforage.com/completion-certificates/tMjbs76F526fF5v3G/NjynCWzGSaWXQCxSX_tMjbs76F526fF5v3G_6adde965de57a23d9753c5f0_1793170219451_completion_certificate.pdf" target="_blank" rel="noopener" class="card">
-      <img src="forage-ds.png" alt="British Airways Data Science certificate">
-      <div class="card-body">
-        <h3>British Airways: Data Science</h3>
-        <p class="meta">Forage job simulation · Python · pandas · scikit-learn · Excel</p>
-        <p>Modeled flight and customer data to set lounge eligibility rules with explicit assumptions, then trained a Random Forest to predict bookings, with feature engineering, cross-validation and feature-importance analysis.</p>
+      <div class="skill-group">
+        <h3>BI &amp; ETL Tools</h3>
+        <div class="tags">
+          <span class="tag"><img src="powerbi.png" alt="">Power BI</span>
+          <span class="tag"><img src="Tableau_Logo.png" alt="">Tableau</span>
+          <span class="tag"><img src="https://cdn.simpleicons.org/talend" alt="">Talend</span>
+          <span class="tag"><img src="excel.png" alt="">Excel</span>
+        </div>
       </div>
-    </a>
 
-  </div>
-</section>
+      <div class="skill-group">
+        <h3>Tools</h3>
+        <div class="tags">
+          <span class="tag"><img src="https://cdn.simpleicons.org/git" alt="">Git</span>
+          <span class="tag"><img src="https://cdn.simpleicons.org/github" alt="">GitHub</span>
+          <span class="tag"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="">VS Code</span>
+          <span class="tag"><img src="https://cdn.simpleicons.org/jira" alt="">JIRA</span>
+          <span class="tag"><img src="https://cdn.simpleicons.org/diagramsdotnet" alt="">draw.io (UML)</span>
+          <span class="tag"><img src="https://cdn.simpleicons.org/camunda" alt="">Camunda (BPMN / DMN)</span>
+          <span class="tag"><img src="https://cdn.simpleicons.org/odoo" alt="">Odoo (ERP/CRM)</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="certificates">
+    <h2 data-num="03">Certificates</h2>
+
+    <div class="card-grid cert-grid">
+
+      <a href="https://coursera.org/share/e037b1e0b3dd0d802a82aa3d7d9356a3" target="_blank" rel="noopener" class="card">
+        <img src="supervisedmlcertif.png" alt="Supervised Machine Learning certificate">
+        <div class="card-body">
+          <h3>Supervised Machine Learning: Regression and Classification</h3>
+          <p class="meta">DeepLearning.AI · Stanford Online · Coursera</p>
+          <p>Covered the fundamentals of supervised learning: linear regression with one and multiple variables, and classification using logistic regression. Learned the mechanics behind training models, including cost functions, gradient descent, feature scaling, and regularization to avoid overfitting.</p>
+        </div>
+      </a>
+
+      <a href="https://coursera.org/share/c2f04f7d703069a2eb512e5db3f59234" target="_blank" rel="noopener" class="card">
+        <img src="advancedlearningcertif.jpg" alt="Advanced Learning Algorithms certificate">
+        <div class="card-body">
+          <h3>Advanced Learning Algorithms</h3>
+          <p class="meta">DeepLearning.AI · Stanford Online · Coursera</p>
+          <p>Learned the theory behind neural networks and how they make predictions, how to evaluate a model and diagnose problems like high bias or high variance, and how decision trees and tree ensembles work.</p>
+        </div>
+      </a>
+
+      <a href="https://coursera.org/share/4e1c93f99307c757242a69f64ff16c70" target="_blank" rel="noopener" class="card">
+        <img src="unsupervisedmlcertif.jpg" alt="Unsupervised Learning, Recommenders, Reinforcement Learning certificate">
+        <div class="card-body">
+          <h3>Unsupervised Learning, Recommenders, Reinforcement Learning</h3>
+          <p class="meta">DeepLearning.AI · Stanford Online · Coursera</p>
+          <p>Learned the concepts behind clustering and anomaly detection, how recommender systems work (collaborative and content-based filtering), and the basic idea of reinforcement learning.</p>
+        </div>
+      </a>
+
+      <a href="https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_6adde965de57a23d9753c5f0_1793105148592_completion_certificate.pdf" target="_blank" rel="noopener" class="card">
+        <img src="forage-da.png" alt="Deloitte Australia Data Analytics certificate">
+        <div class="card-body">
+          <h3>Deloitte Australia: Data Analytics</h3>
+          <p class="meta">Forage job simulation · Tableau · Excel</p>
+          <p>Built a Tableau dashboard on customer telemetry data, then classified and analyzed pay equity in Excel.</p>
+        </div>
+      </a>
+
+      <a href="https://www.theforage.com/completion-certificates/tMjbs76F526fF5v3G/NjynCWzGSaWXQCxSX_tMjbs76F526fF5v3G_6adde965de57a23d9753c5f0_1793170219451_completion_certificate.pdf" target="_blank" rel="noopener" class="card">
+        <img src="forage-ds.png" alt="British Airways Data Science certificate">
+        <div class="card-body">
+          <h3>British Airways: Data Science</h3>
+          <p class="meta">Forage job simulation · Python · pandas · scikit-learn · Excel</p>
+          <p>Modeled flight and customer data to set lounge eligibility rules with explicit assumptions, then trained a Random Forest to predict bookings, with feature engineering, cross-validation and feature-importance analysis.</p>
+        </div>
+      </a>
+
+    </div>
+  </section>
 
   <section id="projects">
-    <h2>Projects</h2>
+    <h2 data-num="04">Projects</h2>
 
-    <div class="card-grid">
+    <div class="card-grid project-grid">
+
       <a href="https://github.com/Emna8888/solarsouk-steg.git" target="_blank" rel="noopener" class="card">
-  <img src="solarsouk.png" alt="Movie Recommendation System project">
-  <div class="card-body">
-    <h3>Solar Micro-Grid Platform with AI Agent and Blockchain</h3>
-    <p class="meta"> Django · DRF · GraphQL · gRPC · LangGraph</p>
-    <p>A platform for balancing solar micro-grids in Tunisia, with pump scheduling, overload detection and carbon credits. Combines a REST and GraphQL API with JWT roles, gRPC telemetry and anomaly detection, plus an AI agent whose decisions are anchored on-chain through a Solidity contract without exposing private meter data.</p>
-  </div>
-</a>
-<a href="https://github.com/Emna8888/autism-prevalence-analysis" target="_blank" rel="noopener" class="card">
-  <img src="autism-dashboard.png" alt="Autism prevalence Streamlit dashboard">
-  <div class="card-body">
-    <h3>Data Warehousing and Predictive Analytics for Autism Prevalence</h3>
-    <p class="meta">Python · PostgreSQL · PygramETL · Atoti · Streamlit · scikit-learn</p>
-    <p>Designed a star-schema warehouse and an ETL pipeline that cleans, normalizes and geographically enriches the data before loading it. Explored it with Atoti OLAP (hierarchies, drill-down, slice, dice, pivot), then added Random Forest prevalence prediction and Isolation Forest to flag atypical estimates, with the whole workflow run and monitored from a Streamlit app.</p>
-  </div>
-</a>
-<a href="https://github.com/Emna8888/covid_analysis.git" target="_blank" rel="noopener" class="card">
-  <img src="covid-dashboard.png" alt="covid analysis project">
-  <div class="card-body">
-    <h3>COVID-19 Decision Support and Predictive System</h3>
-    <p class="meta">Talend · PostgreSQL · Power BI · IBM Cognos · Python</p>
-    <p>Designed an end-to-end BI pipeline: Talend ETL into a PostgreSQL star schema with consistency checks, DAX-based KPI analysis in Power BI, then K-Means country segmentation and Prophet forecasts benchmarked against a naive baseline, delivered as an IBM Cognos report.</p>
-  </div>
-</a>
- <a href="https://github.com/RITEJ-HUB/dbt-star-schema-project.git" target="_blank" rel="noopener" class="card">
-        <img src="12_lineage_dag.png" alt="dbt-star schema project">
-  <div class="card-body">
-    <h3>AI-Tested and AI-Documented Data Warehouse</h3>
-    <p class="meta">dbt-core · PostgreSQL · SQL · Jinja · Git</p>
-    <p>Built a Kimball warehouse in three layers with an incremental fact table, surrogate keys and a role-playing date dimension. Tracked customer history with SCD Type 2 snapshots, validated the data with automated tests and source reconciliation that caught lost rows, and added an AI assistant that writes column descriptions from the dbt manifest.</p>
-  </div>
-</a>
+        <img src="solarsouk.png" alt="SolarSouk micro-grid platform">
+        <div class="card-body">
+          <h3>Solar Micro-Grid Platform with AI Agent and Blockchain</h3>
+          <ul class="chips"><li>Django</li><li>DRF</li><li>GraphQL</li><li>gRPC</li><li>LangGraph</li><li>Solidity</li></ul>
+          <p>A platform for balancing solar micro-grids in Tunisia, with pump scheduling, overload detection and carbon credits. Combines a REST and GraphQL API with JWT roles, gRPC telemetry and anomaly detection, plus an AI agent whose decisions are anchored on-chain through a Solidity contract without exposing private meter data.</p>
+        </div>
+      </a>
 
-<a href="https://github.com/Emna8888/movie-recommender.git" target="_blank" rel="noopener" class="card">
+      <a href="https://github.com/Emna8888/autism-prevalence-analysis" target="_blank" rel="noopener" class="card">
+        <img src="autism-dashboard.png" alt="Autism prevalence Streamlit dashboard">
+        <div class="card-body">
+          <h3>Data Warehousing and Predictive Analytics for Autism Prevalence</h3>
+          <ul class="chips"><li>Python</li><li>PostgreSQL</li><li>PygramETL</li><li>Atoti</li><li>Streamlit</li><li>scikit-learn</li></ul>
+          <p>Designed a star-schema warehouse and an ETL pipeline that cleans, normalizes and geographically enriches the data before loading it. Explored it with Atoti OLAP (hierarchies, drill-down, slice, dice, pivot), then added Random Forest prevalence prediction and Isolation Forest to flag atypical estimates, with the whole workflow run and monitored from a Streamlit app.</p>
+        </div>
+      </a>
+
+      <a href="https://github.com/Emna8888/covid_analysis.git" target="_blank" rel="noopener" class="card">
+        <img src="covid-dashboard.png" alt="COVID-19 analysis dashboard">
+        <div class="card-body">
+          <h3>COVID-19 Decision Support and Predictive System</h3>
+          <ul class="chips"><li>Talend</li><li>PostgreSQL</li><li>Power BI</li><li>IBM Cognos</li><li>Python</li></ul>
+          <p>Designed an end-to-end BI pipeline: Talend ETL into a PostgreSQL star schema with consistency checks, DAX-based KPI analysis in Power BI, then K-Means country segmentation and Prophet forecasts benchmarked against a naive baseline, delivered as an IBM Cognos report.</p>
+        </div>
+      </a>
+
+      <a href="https://github.com/RITEJ-HUB/dbt-star-schema-project.git" target="_blank" rel="noopener" class="card">
+        <img src="12_lineage_dag.png" alt="dbt lineage graph of the data warehouse">
+        <div class="card-body">
+          <h3>AI-Tested and AI-Documented Data Warehouse</h3>
+          <ul class="chips"><li>dbt-core</li><li>PostgreSQL</li><li>SQL</li><li>Jinja</li><li>Git</li></ul>
+          <p>Built a Kimball warehouse in three layers with an incremental fact table, surrogate keys and a role-playing date dimension. Tracked customer history with SCD Type 2 snapshots, validated the data with automated tests and source reconciliation that caught lost rows, and added an AI assistant that writes column descriptions from the dbt manifest.</p>
+        </div>
+      </a>
+
+      <a href="https://github.com/Emna8888/movie-recommender.git" target="_blank" rel="noopener" class="card">
         <img src="streamlit.png" alt="Movie Recommendation System project">
         <div class="card-body">
           <h3>Movie Recommendation System</h3>
-          <p class="meta">Python · Pandas · Scikit-learn · Streamlit</p>
+          <ul class="chips"><li>Python</li><li>Pandas</li><li>Scikit-learn</li><li>Streamlit</li></ul>
           <p>Built a movie recommendation engine on the MovieLens dataset, combining content-based filtering, collaborative filtering (SVD), a time-aware model, and a hybrid approach, with an interactive interface in Streamlit.</p>
         </div>
       </a>
+
     </div>
-
   </section>
 
-  <section id="resume">
-    <h2>Resume</h2>
-    <a href="CV_Emna_Ghannem_EN.pdf" download>Download CV</a>
-  </section>
+  <footer id="contact">
+    <h2 class="contact-title">Let's <em>talk</em></h2>
+    <p class="contact-text">I'm looking for a PFE internship starting February 2027 in BI / Data Analytics.</p>
+    <div class="socials">
+      <a href="mailto:emna.ghannem@outlook.fr" aria-label="Email" title="Email">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+      </a>
+      <a href="https://github.com/Emna8888" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/in/emna-ghannem-540029337/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+        <svg viewBox="0 0 128 128" fill="currentColor" aria-hidden="true"><path d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3zM39.17 107H21.06V48.73h18.11zm-9-66.21a10.5 10.5 0 1110.49-10.5 10.5 10.5 0 01-10.54 10.48zM107 107H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53V48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75z"/></svg>
+      </a>
+    </div>
+    <p>&copy; 2026 Emna Ghannem</p>
+  </footer>
 
- 
-
- <footer id="contact">
-  <div class="socials">
-    <a href="mailto:emna.ghannem@outlook.fr" aria-label="Email" title="Email">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-    </a>
-    <a href="https://github.com/Emna8888" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-    </a>
-    <a href="https://www.linkedin.com/in/emna-ghannem-540029337/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
-      <svg viewBox="0 0 128 128" fill="currentColor" aria-hidden="true"><path d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3zM39.17 107H21.06V48.73h18.11zm-9-66.21a10.5 10.5 0 1110.49-10.5 10.5 10.5 0 01-10.54 10.48zM107 107H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53V48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75z"/></svg>
-    </a>
-  </div>
-  <p>&copy; 2026 Emna Ghannem</p>
-</footer>
- <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
